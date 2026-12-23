@@ -1,0 +1,6 @@
+from question import Question
+q1=Question(1,"Who is Deadpool?",["Hero","Villain","Anti-Hero",'None'],"Anti-Hero")
+print(q1.id)
+print(q1.question)
+print(q1.options)
+print(q1.answer)
